@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/krallin/tini"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "tini",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tini"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.19.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a32b003d5c9203e82735c1ed339bd1b863a774c93ab51725450e2dee13417c67"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "06132004dc4e36650a42048373c6eab0cf5e89fe23f80bc49c49d636a9e9ba4d"
+        }
+      ],
+      "purl": "pkg:rpm/tini@0.19.0-1",
+      "type": "library",
+      "version": "0.19.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0fd35a7030052acd9f58948d1d900fe1e432ee37103c5561554408bdac6bbf0d"
+        }
+      ],
+      "name": "tini-0.19.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/krallin/tini/archive/tini-0.19.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "tini-0.19.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/krallin/tini"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "tini",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tini"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.19.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a32b003d5c9203e82735c1ed339bd1b863a774c93ab51725450e2dee13417c67"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "06132004dc4e36650a42048373c6eab0cf5e89fe23f80bc49c49d636a9e9ba4d"
+        }
+      ],
+      "purl": "pkg:rpm/tini@0.19.0-1",
+      "type": "library",
+      "version": "0.19.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

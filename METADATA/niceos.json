@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:krallin:tini:*:*:*:*:*:*:*:*",
+      "reason": "github krallin/tini"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:tini:tini:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "gcc",
+      "glibc-devel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/tini@0.19.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "06132004dc4e36650a42048373c6eab0cf5e89fe23f80bc49c49d636a9e9ba4d",
+  "metadata_format": 2,
+  "package_dir": "tini",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/tini.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "tini-0.19.0.tar.gz",
+        "gost12": "9966caf29e7dbf984183c39236d63b7f65d7334ac277e0cb473eeefff2eeac5a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "tini-0.19.0.tar.gz",
+        "remote_url": "https://github.com/krallin/tini/archive/tini-0.19.0.tar.gz",
+        "sha256": "0fd35a7030052acd9f58948d1d900fe1e432ee37103c5561554408bdac6bbf0d",
+        "size": 32369,
+        "token": "https://github.com/krallin/tini/archive/tini-0.19.0.tar.gz",
+        "wanted": "tini-0.19.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.19.0-1",
+    "gost12": "49a7469658f562cdcf3765a138da4aa799a4b3a6c2b4af1920a18fbe40484778",
+    "license": "MIT",
+    "name_tag": "tini",
+    "preprocessed_sha256": "96a1ef881b6b77afc828053729e75a1f74798c8eb72478a3067b362c99d14070",
+    "release": "1",
+    "sha256": "a32b003d5c9203e82735c1ed339bd1b863a774c93ab51725450e2dee13417c67",
+    "summary": "A tiny but valid init for containers",
+    "url": "https://github.com/krallin/tini",
+    "version": "0.19.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "krallin/tini"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

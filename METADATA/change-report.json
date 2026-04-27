@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "tini",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.19.0-1",
+        "old": "0.19.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "tini",
+        "old": "tini"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.19.0",
+        "old": "0.19.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "tini-0.19.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "a32b003d5c9203e82735c1ed339bd1b863a774c93ab51725450e2dee13417c67",
+      "exists_in_core": true,
+      "new_sha256": "a32b003d5c9203e82735c1ed339bd1b863a774c93ab51725450e2dee13417c67",
+      "old_lock_sha256": "a32b003d5c9203e82735c1ed339bd1b863a774c93ab51725450e2dee13417c67"
+    },
+    "spec_file": "tini.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "tini",
+  "run_id": "20260427T175349Z"
+}
